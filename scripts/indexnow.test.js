@@ -42,8 +42,8 @@ test('extracts sitemap URLs and maps every current entry through Vercel routing'
 test('resolves clean blog landing and nested article routes from Vercel rules', () => {
   const config = JSON.parse(fs.readFileSync(path.join(root, 'vercel.json'), 'utf8'));
   assert.equal(api.resolvePublicRoute('https://www.yashipdf.online/blog', config, root).file, 'blog.html');
-  assert.equal(api.resolvePublicRoute('https://www.yashipdf.online/blog/how-to-archive-documents-using-pdf/a', config, root).file, 'blog/how-to-archive-documents-using-pdf/a.html');
-  assert.equal(api.resolvePublicRoute('https://www.yashipdf.online/blog/best%20file%20format%20for%20digital%20documents', config, root).file, 'blog/best file format for digital documents.html');
+  assert.equal(api.resolvePublicRoute('https://www.yashipdf.online/blog/how-to-archive-documents-using-pdf-a', config, root).file, 'blog/how-to-archive-documents-using-pdf-a.html');
+  assert.equal(api.resolvePublicRoute('https://www.yashipdf.online/blog/best-file-format-for-digital-documents', config, root).file, 'blog/best-file-format-for-digital-documents.html');
 });
 
 test('maps a modified canonical page and its removed previous URL without duplicate notifications', () => {

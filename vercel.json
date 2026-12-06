@@ -3,8 +3,53 @@
   "trailingSlash": false,
   "redirects": [
     {
-      "source": "/blog/best-file-format-for-digital-documents",
-      "destination": "/blog/best%20file%20format%20for%20digital%20documents",
+      "source": "/blog/best%20file%20format%20for%20digital%20documents",
+      "destination": "/blog/best-file-format-for-digital-documents",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-archive-documents-using-pdf/a",
+      "destination": "/blog/how-to-archive-documents-using-pdf-a",
+      "permanent": true
+    },
+    {
+      "source": "/2026/06/ssc-upsc-50kb.html",
+      "destination": "/blog/compress-image-to-50kb-online-free",
+      "permanent": true
+    },
+    {
+      "source": "/2026/06/ssc-upsc-50kb",
+      "destination": "/blog/compress-image-to-50kb-online-free",
+      "permanent": true
+    },
+    {
+      "source": "/pdf-merger",
+      "destination": "/img-pdf",
+      "permanent": true
+    },
+    {
+      "source": "/pdf-to-jpg",
+      "destination": "/jpg-png",
+      "permanent": true
+    },
+    {
+      "source": "/pdf-to-jpg-converter",
+      "destination": "/jpg-png",
+      "permanent": true
+    },
+    {
+      "source": "/video-resizer",
+      "destination": "/resize",
+      "permanent": true
+    },
+    {
+      "source": "/tools",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/",
+      "destination": "/",
       "permanent": true
     },
     {
@@ -145,10 +190,6 @@
   ],
   "rewrites": [
     {
-      "source": "/blog/how-to-archive-documents-using-pdf/a",
-      "destination": "/blog/how-to-archive-documents-using-pdf/a.html"
-    },
-    {
       "source": "/blog",
       "destination": "/blog.html"
     },
@@ -237,6 +278,15 @@
         {
           "key": "Cache-Control",
           "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/api/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
         }
       ]
     }
